@@ -8,4 +8,4 @@
 
 ##四、[Mongosync需求及bug反馈](Mongosync需求及bug反馈)
 ###感谢
-mongosync的用法主要是基于https://github.com/dumingyou/mongo-tools项目, 在此真诚的感谢mongo-tools的作者。
+mongosync的用法主要是基于https://github.com/dumingyou/mongo-tools 项目, 在此真诚的感谢mongo-tools的作者。
