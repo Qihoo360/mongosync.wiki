@@ -11,7 +11,7 @@
 ##3、多线程支持
 
      多线程工作的原理如下图所示:
-     [[ http://imgur.com/a/sVGQc | height = 100px ]]
+     <img src="http://imgur.com/a/sVGQc" height = "400" width = "480" alt="1">
 
  
 ##4、支持从库同步
