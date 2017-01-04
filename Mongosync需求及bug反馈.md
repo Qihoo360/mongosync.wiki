@@ -1,0 +1,1 @@
+如果用户在实际的应用场景中对mongosync有新的功能需求，或者在使用mongosync的过程中发现了bug，欢迎用户发邮件至g-infra@list.qihoo.net或者g-dba@list.qihoo.net，与我们取得联系，我们将及时回复。
