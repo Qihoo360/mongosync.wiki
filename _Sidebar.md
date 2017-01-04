@@ -1,5 +1,5 @@
 ##一、[简介](wiki/简介)
-##二、[Mongosync 特点](wiki/mongosync 特点)
+##二、[Mongosync 特点](mongosync 特点)
 ##三、mongosync使用说明
 - 1. [安装](wiki/安装)
 - 2. [参数说明](wiki/参数说明)
