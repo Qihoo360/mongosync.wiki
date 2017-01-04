@@ -11,7 +11,7 @@
 ##3、多线程支持
 
      多线程工作的原理如下图所示:
-     [Imgur](http://i.imgur.com/OLw5Ern.png)
+     ![Imgur](http://i.imgur.com/OLw5Ern.png)
 
  
 ##4、支持从库同步
