@@ -7,3 +7,5 @@
 - 4. [性能测试数据](wiki/性能测试数据)  
 
 ##四、[Mongosync需求及bug反馈](Mongosync需求及bug反馈)
+###感谢
+mongosync的用法主要是基于https://github.com/dumingyou/mongo-tools项目, 在此真诚的感谢mongo-tools的作者。
